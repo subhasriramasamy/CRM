@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # End-to-End CRM Sales Analytics & AI Forecasting Engine
 
 
