@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # End-to-End CRM Sales Analytics & AI Forecasting Engine
 
 
@@ -185,3 +186,7 @@ pip install -r requirements.txt
 
 **Author:** Subhasri R  
 Integrated MSc Data Science | Coimbatore Institute of Technology
+=======
+# CRM
+End-to-end CRM Sales Analytics pipeline (Python, PostgreSQL, XGBoost, Power BI) turning raw data into risk-adjusted revenue forecasts ($3.89M → $2.54M), automated Next-Best-Action rules, and live What-If scenario modeling.
+>>>>>>> ae220091e5437c5543bc2d23b525b2ebbeeaf111
